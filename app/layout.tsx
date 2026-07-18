@@ -1,0 +1,5 @@
+import type {Metadata} from "next";
+import "./globals.css";
+const base="https://dsp25scm14k.github.io/_dev_Apple_SrIOSEngineeriCloud/";
+export const metadata:Metadata={metadataBase:new URL(base),title:"Dev Kumar | Senior iOS Engineer · Cloud Continuity",description:"Dev Kumar builds resilient native experiences across iOS, macOS, and cloud-connected systems.",openGraph:{title:"Dev Kumar | Everything you need. Everywhere you are.",description:"Native experiences · cloud continuity",url:base,type:"website",images:[{url:"/_dev_Apple_SrIOSEngineeriCloud/og.png",width:1200,height:630,alt:"Dev Kumar senior iOS engineering portfolio"}]},twitter:{card:"summary_large_image",title:"Dev Kumar | Cloud Continuity",description:"Native experiences engineered to stay continuous.",images:["/_dev_Apple_SrIOSEngineeriCloud/og.png"]},icons:{icon:"/_dev_Apple_SrIOSEngineeriCloud/favicon.svg"}};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}
